@@ -1,0 +1,124 @@
+﻿
+> pet-help-app@1.0.0 build:h5
+> uni build
+
+缂栬瘧鍣ㄧ増鏈細5.07锛坴ue3锛?姝ｅ湪缂栬瘧涓?..
+npm.cmd : DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated 
+and will be removed in Dart Sass 2.0.0.
+所在位置 行:1 字符: 57
++ ...  $env:Path; & "C:\Program Files\nodejs\npm.cmd" run build:h5 2>&1 | O ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DEPRECATION WAR...art Sass 2.0.0. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\App.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?25 鈹?@import 'uview-plus/index.scss';
+   鈹?        ^^^^^^^^^^^^^^^^^^^^^^^
+   鈺?    src\App.vue 25:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\pages\login\login.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\pages\index\index.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\pages\help\publish-demand.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\pages\wallet\wallet.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\pages\message\message.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be rem
+oved in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   鈺?24 鈹?@import "@/uni.scss";
+   鈹?        ^^^^^^^^^^^^
+   鈺?    src\pages\message\chat.vue 24:9  root stylesheet
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will b
+e removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
